@@ -1,3 +1,3 @@
-#ADO1-FISICA
+ADO1-FISICA
 
 Bruno Lago e Fabio Nascimento
